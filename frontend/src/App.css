@@ -1,0 +1,138 @@
+/* ===== Reset ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* ===== Background Fullscreen Gunung ===== */
+.background {
+  background: url("https://images.unsplash.com/photo-1501785888041-af3ef285b470")
+    no-repeat center center/cover;
+  height: 100vh;
+  width: 100vw;
+  position: relative;
+}
+
+/* ===== Overlay Gelap Agar Teks Jelas ===== */
+.overlay {
+  background: rgba(0, 0, 0, 0.55);
+  height: 100%;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ===== Container Utama (Glassmorphism) ===== */
+.app-container {
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(10px);
+  padding: 2rem;
+  border-radius: 20px;
+  width: 90%;
+  max-width: 500px;
+  text-align: center;
+  color: white;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.6);
+}
+
+/* ===== Judul ===== */
+.title {
+  font-size: 2.5rem;
+  margin-bottom: 1.5rem;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.9);
+}
+
+/* ===== Input Section ===== */
+.input-section {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 2rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.input-section input {
+  padding: 0.7rem 1rem;
+  border: none;
+  border-radius: 10px;
+  outline: none;
+  width: 65%;
+  min-width: 180px;
+  font-size: 1rem;
+}
+
+.input-section button {
+  padding: 0.7rem 1.2rem;
+  border: none;
+  border-radius: 10px;
+  background: #ff6b6b;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.input-section button:hover {
+  background: #ff4757;
+}
+
+/* ===== Todo List ===== */
+.todo-list {
+  list-style: none;
+  width: 100%;
+}
+
+.todo-list li {
+  background: rgba(0, 0, 0, 0.4);
+  padding: 0.8rem 1rem;
+  border-radius: 12px;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: 0.3s;
+}
+
+.todo-list li:hover {
+  transform: scale(1.03);
+  background: rgba(0, 0, 0, 0.6);
+}
+
+.todo-list li.completed span {
+  text-decoration: line-through;
+  color: #d1d1d1;
+}
+
+.todo-list li button {
+  background: transparent;
+  border: none;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: 0.3s;
+  color: white;
+}
+
+.todo-list li button:hover {
+  transform: scale(1.2);
+  color: #ff6b6b;
+}
+
+/* ===== Empty State ===== */
+.empty {
+  text-align: center;
+  opacity: 0.9;
+}
+
+/* ===== Responsiveness ===== */
+@media (max-width: 600px) {
+  .title {
+    font-size: 1.8rem;
+  }
+
+  .app-container {
+    padding: 1.5rem;
+  }
+}
